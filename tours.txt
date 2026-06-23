@@ -1,0 +1,6 @@
+Kayack;Jose Cornejo;4;10000
+Canopy;Leo Messi;10;15000
+Surf;Jack Kahuna Laguna;2;30000
+Mirador Volcan;Bear Grylls;8;20000
+Paracaidismo;Boom McCondor;3;10000
+Paintball;Soldado Ryan;10;5000
